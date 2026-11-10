@@ -1,3 +1,11 @@
+![Ovia Inc — Mem0: the memory layer for AI agents, context that persists](docs/images/banner-sm.png)
+
+> **Ovia Inc fork** — We maintain this fork of [mem0ai/mem0](https://github.com/mem0ai/mem0): the memory layer for AI agents — drop-in memory infrastructure for agents and applications, built for production, so context persists across conversations instead of evaporating at the end of each one.
+>
+> **Story:** memory is the load-bearing wall of context engineering: an agent that cannot retain what it learned restarts from zero every session. Mem0 is the most widely adopted open answer to that problem, and the natural counterpart to the latent-memory research on the shelf (Memorilla). The fork sits on the memory shelf for evaluation wherever a build needs persistent, queryable agent memory. Upstream credit: Mem0. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+
+---
+
 <p align="center">
   <a href="https://github.com/mem0ai/mem0">
     <img src="docs/images/banner-sm.png" width="800px" alt="Mem0 - The Memory Layer for Personalized AI">
